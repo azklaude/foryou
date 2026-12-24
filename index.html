@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#FFF8FA">
+<meta name="description" content="A little something made with love.">
+<title>A little something for you</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<div class="prog" id="prog" aria-hidden="true"></div>
+<div id="fx" aria-hidden="true"></div>
+
+<section class="intro" id="intro" aria-label="Opening">
+  <div>
+    <p class="l1" data-t="intro.l1"></p>
+    <p class="l2" data-t="intro.l2"></p>
+    <p class="l3" data-t="intro.l3"></p>
+    <div class="l4"><button class="btn pri" id="open" type="button" data-t="intro.cta"></button></div>
+  </div>
+</section>
+
+<main class="story" id="story" inert>
+  <section class="sec hero" id="hero">
+    <p class="eyebrow rv" data-t="hero.eyebrow"></p>
+    <h1 class="rv" style="--i:1" data-t="hero.title"></h1>
+    <p class="lead rv" style="--i:2" data-t="hero.description"></p>
+    <p class="days rv" id="days" hidden></p>
+    <a class="btn sec2 rv" style="--i:3" href="#askSec" data-t="hero.cta"></a>
+  </section>
+
+  <section class="sec" id="askSec">
+    <div class="card rv" id="ask">
+      <p class="eyebrow" data-t="ask.eyebrow"></p>
+      <h2 id="askQ" aria-live="polite"></h2>
+      <div class="arena" id="arena">
+        <button class="btn pri" id="yes" type="button" data-t="ask.yesLabel"></button>
+        <button class="btn sec2 no" id="no" type="button" data-t="ask.noLabel"></button>
+      </div>
+      <div class="reply" id="reply" hidden tabindex="-1" aria-live="polite"></div>
+      <a class="btn sec2" id="more" href="#letter" hidden data-t="ask.cta"></a>
+    </div>
+  </section>
+
+  <section class="sec" id="letter">
+    <h2 class="rv" data-t="letter.title"></h2>
+    <div id="letterCards"></div>
+  </section>
+
+  <section class="sec" id="reasons">
+    <p class="eyebrow rv" data-t="reasons.eyebrow"></p>
+    <h2 class="rv" data-t="reasons.title"></h2>
+    <div id="reasonList"></div>
+  </section>
+
+  <section class="sec wide" id="memories">
+    <p class="eyebrow rv" data-t="memories.eyebrow"></p>
+    <h2 class="rv" data-t="memories.title"></h2>
+    <div class="gal" id="gal"></div>
+  </section>
+
+  <section class="sec" id="timeline">
+    <p class="eyebrow rv" data-t="timeline.eyebrow"></p>
+    <h2 class="rv" data-t="timeline.title"></h2>
+    <ol class="tl" id="tl"></ol>
+  </section>
+
+  <section class="sec" id="miss">
+    <h2 class="rv" data-t="miss.title"></h2>
+    <div id="missList"></div>
+  </section>
+
+  <section class="sec" id="secret">
+    <div class="card rv">
+      <h2 data-t="secret.teaser"></h2>
+      <button class="btn pri" id="secretOpen" type="button" data-t="secret.button"></button>
+    </div>
+  </section>
+
+  <section class="final" id="final">
+    <p class="rv" data-t="final.pre"></p>
+    <h2 class="big rv" style="--i:1" data-t="final.title"></h2>
+    <p class="fmsg rv" style="--i:2" data-t="final.message"></p>
+    <p class="sig rv" style="--i:3" data-t="final.signature"></p>
+    <p class="made rv" style="--i:4" data-t="final.made"></p>
+    <button class="egg" id="egg" type="button" aria-label="A tiny heart">♡</button>
+    <div id="eggMsg" hidden>
+      <p class="egg-l" data-t="egg.line"></p>
+      <p data-t="egg.message"></p>
+    </div>
+  </section>
+</main>
+
+<button class="music" id="music" type="button" aria-label="Play our song" hidden>
+  <span class="bars"><i></i><i></i><i></i></span>
+</button>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="Details">
+  <button class="x" id="ovx" type="button" aria-label="Close">✕</button>
+  <div class="ov-body" id="ovb"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
