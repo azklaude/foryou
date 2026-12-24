@@ -19,7 +19,7 @@ const siteConfig = {
 };
 
 const loveContent = {
-  intro: { l1: "hai, cantik", l2: "aku bikin ini untukmu", l3: "Take a little moment.", cta: "Buka ini" },
+  intro: { l1: "hai, sayang", l2: "aku bikin hal kecil untukmu", l3: "Take a little moment.", cta: "Buka ini" },
   hero: {
     eyebrow: "A little something for you",
     title: "Do you know how much I love you?",
@@ -31,7 +31,7 @@ const loveContent = {
     yesLabel: "YES", noLabel: "NO",
     // index 0 is the starting question; each NO attempt moves one step forward
     no: [
-      "Do you love me?", "Do you love me? 🥺", "beneran..? 🥺", "kamu beneran pencet itu?",
+      "Do you love me?", "Do you love me? 🥺", "beneran..? 🥺", "kamu beneran milih itu?",
       "sakit hati aku wak 😭", "Okay... aku pura-pura ngga liat", "PLSSS 😭",
       "literally cuma satu jawaban yang bener 😡", "Okay okay, kamu menang 😭", "Fine. Press YES already."
     ],
