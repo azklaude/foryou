@@ -6,7 +6,7 @@
 // Use {partner} and {sender} anywhere to insert the names below.
 // ===============================
 const siteConfig = {
-  partnerName: "My gergeous mommy",
+  partnerName: "Perempuan yang selalu kucintai",
   senderName: "The man who always loves you",
   music: {
     enabled: true,
@@ -111,7 +111,7 @@ const loveContent = {
     title: "I love you.",
     message: "Today, tomorrow, and in all the ordinary little moments in between.",
     signature: "— {sender}",
-    made: "Made with love, just for {partner}."
+    made: "Made with love, untuk {partner}."
   },
   egg: { line: "okay, you weren't supposed to find this yet ♡", message: "Since you're here: I'd choose you in every version of this." }
 };
